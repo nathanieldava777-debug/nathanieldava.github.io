@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>day1 exploit. — Solutions that scale</title>
+	<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+	<header class="site-header">
+		<div class="container header-inner">
+			<div class="brand"></Zerohack>.</div>
+			<nav class="main-nav">
+				<a href="#about">About</a>
+				<a href="#services">Services</a>
+				<a href="#team">Team</a>
+				<a href="#contact">Contact</a>
+			</nav>
+		</div>
+	</header>
+
+	<main>
+		<section class="hero">
+			<div class="container hero-inner">
+				<div class="hero-copy">
+					<h1>Build faster. Deliver reliably.</h1>
+					<p>Acme Co. designs and operates dependable web platforms for ambitious teams — from strategy to scale.</p>
+					<p><a class="btn" href="#contact">Get in touch</a></p>
+				</div>
+			<div class="hero-media">
+				<img src="images/hero.svg" alt="Illustration: team collaboration">
+				<img src="images/blackarch.svg" alt="BlackArch Linux logo" class="blackarch-img">
+			</div>
+			<img src="images/math.png" alt="Math formulas" class="math-img">
+		</div>
+	</section>		<section id="about" class="container about">
+			<h2>About Us</h2>
+			<p>Founded in 2015, Acme Co. helps companies accelerate product delivery by combining engineering expertise with practical design and operations. We prioritize clear communication, measurable outcomes, and long-term reliability.</p>
+		</section>
+
+		<section id="services" class="container services">
+			<h2>Services</h2>
+			<div class="grid services-grid">
+				<div class="card">
+					<img src="images/service1.svg" alt="Strategy icon" />
+					<h3>Product Strategy</h3>
+					<p>Market-aligned roadmaps, discovery sprints, and prioritization to set the right direction.</p>
+				</div>
+				<div class="card">
+					<img src="images/service2.svg" alt="Engineering icon" />
+					<h3>Engineering</h3>
+					<p>Frontend, backend, and cloud engineering focused on maintainability and performance.</p>
+				</div>
+				<div class="card">
+					<img src="images/service3.svg" alt="Reliability icon" />
+					<h3>Reliability</h3>
+					<p>Monitoring, incident response, and SRE practices that keep customers happy.</p>
+				</div>
+			</div>
+		</section>
+
+		<section id="team" class="container team">
+			<h2>Our Team</h2>
+			<p class="muted">Small, senior, and cross-functional.</p>
+			<div class="grid team-grid">
+						<div class="team-member">
+							<img src="images/team1.svg" alt="nathaniel b. dava — CEO">
+							<h4>nathaniel b. dava</h4>
+							<p class="muted">CEO</p>
+						</div>
+						<div class="team-member">
+							<img src="images/team2.svg" alt="Ben Carter — CTO">
+							<h4>Ben Carter</h4>
+							<p class="muted">CTO</p>
+						</div>
+						<div class="team-member">
+							<img src="images/team3.svg" alt="Cara Diaz — Head of Product">
+							<h4>Cara Diaz</h4>
+							<p class="muted">Head of Product</p>
+						</div>
+			</div>
+		</section>
+
+		<section id="contact" class="container contact">
+			<h2>Contact</h2>
+			<p>Interested in working together? Tell us about your project.</p>
+			<form class="contact-form" onsubmit="alert('This is a demo form. Email us at hello@acme.co'); return false;">
+				<label>
+					Name
+					<input type="text" name="name" placeholder="Your name" required>
+				</label>
+				<label>
+					Email
+					<input type="email" name="email" placeholder="you@example.com" required>
+				</label>
+				<label>
+					Message
+					<textarea name="message" rows="4" placeholder="Brief description"></textarea>
+				</label>
+				<button class="btn" type="submit">Send message</button>
+			</form>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container footer-inner">
+			<div>© <span id="year"></span> Acme Co. All rights reserved.</div>
+			<div class="muted">Made with care.</div>
+		</div>
+	</footer>
+
+	<script>
+		document.getElementById('year').textContent = new Date().getFullYear();
+	</script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#60a5fa" />
+      <stop offset="1" stop-color="#7c3aed" />
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="#eef2ff" rx="18"/>
+  <g transform="translate(40,40)">
+    <rect x="0" y="0" width="420" height="240" rx="12" fill="url(#g)" opacity="0.95"/>
+    <g transform="translate(12,12)">
+      <circle cx="340" cy="60" r="28" fill="#fff" opacity="0.15"/>
+      <rect x="10" y="10" width="120" height="18" rx="8" fill="#fff" opacity="0.14"/>
+    </g>
+    <g transform="translate(0,270)">
+      <rect x="0" y="0" width="420" height="120" rx="8" fill="#fff" opacity="0.6"/>
+      <text x="16" y="42" font-family="sans-serif" font-size="20" fill="#0f172a">Team collaboration</text>
+    </g>
+  </g>
+</svg>
